@@ -1,4 +1,4 @@
-# Best AI Video Formula for Animation — Lock Character, Sound & Quality
+# ai-video-formula-20261206
 
 Entry for the make.fun bounty: https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804
 
